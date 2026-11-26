@@ -7,11 +7,15 @@
     <!-- (Start) Discord Embed -->
     <meta content="A bientôt! On se retrouve ailleurs 🤗" property="og:title" />
     <meta content="Dès le 01/01/2027, je ne suis plus. Et il sera temps de tourner la page... (+ d'infos)" property="og:description" />
-    <meta content="https://chefuichef.fr/discord-end/of-support" property="og:url" />
+    <meta content="https://chefuichef.fr/discord-end-of-support" property="og:url" />
     <meta content="article" property="og:type" />
     <meta content="#646BB1" data-react-helmet="true" name="theme-color">
     <!-- (End) Discord Embed -->
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
         body {
             background-color: #080808;
             color: #B0B0B0;
@@ -46,6 +50,25 @@
         strong {
             color:#FFF;
         }
+        
+        footer article {
+            margin: auto;
+            max-width: 1080px;
+        }
+        
+        .button {
+            text-decoration: none;
+            padding: 6px;
+            border-radius: 8px;
+        }
+        .fluxer {
+            background-color: #4641D9;
+            color: #FFFFFF;
+            transition-duration: 0.3s;
+        }
+        .fluxer:hover {
+            background-color: #6C6BD6;
+        }
 
         @media (max-width: 768px) {
             h1,h2 {
@@ -55,12 +78,70 @@
                 padding: 0 0 0 12px;
             }
         }
-    </style>
+        
+        h1[id], h2[id], h3[id], h4[id], h5[id], h6[id] {
+            scroll-margin-top: 16px;
+            cursor: pointer;
+        }
 
+
+        .copy-container {
+            background-color: RGBA(128,128,128,0.05);
+            padding: 2px;
+            border: 2px dashed #808080;
+            border-radius: 8px;
+            display: flex;
+            gap: 8px;
+            max-width: 400px;
+        }
+        .copy-container > * {
+            font-family: Consolas;
+        }
+
+        .copy-container input {
+            flex: 1;
+            padding: 10px 12px;
+            border: 0;
+            border-radius: 8px;
+            color: #FFFFFF;
+            font-size: 14px;
+            background: RGBA(0,0,0,0.05);
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .copy-container button {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 8px;
+            background: RGBA(128,128,128,0.15);
+            color: white;
+            cursor: pointer;
+        }
+
+        .copy-container button:hover {
+            background: RGBA(128,128,128,0.35);
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('h1[id], h2[id], h3[id], h4[id], h5[id], h6[id]').forEach(titre => {
+                titre.addEventListener('click', () => {
+                    window.location.hash = titre.id;
+                });
+            });
+        });
+        
+        function copierTexte() {
+          const champ = document.getElementById("monTexte");
+          navigator.clipboard.writeText(champ.value);
+        }
+    </script>
 </head>
 <body>
     <header>
         <h1>01/01/2027 - Fin de Discord</h1>
+        <hr>
     </header>
     <main>
         <article>
@@ -71,7 +152,7 @@
             <p>Ce n’est pas une décision que j’ai prise sur un coup de tête. Elle est le résultat de plusieurs événements, de nombreuses controverses et, surtout, d’une perte de confiance qui s’est installée petit à petit.</p>
             <p>Alors, je me suis dit qu’il était temps de vous expliquer pourquoi.</p>
 
-            <h2 id="why" href=".#why">- Pourquoi en arriver là ?</h2>
+            <h2 id="why">- Pourquoi en arriver là ?</h2>
 
             <p>Discord a longtemps été une plateforme que j’appréciais énormément. Elle permettait de réunir des communautés, de discuter entre amis, de partager nos passions et de passer de bons moments ensemble. C’était simple, pratique et plutôt agréable à utiliser.</p>
             <p>Mais, au fil du temps, certaines décisions ont commencé à me faire sérieusement réfléchir.</p>
@@ -146,8 +227,24 @@
             
             <p><strong>À bientôt tout le monde, et longue vie aux communautés libres !</strong> 💙</p>
 
-            <p>- <i>Chef Ui Chef, l'Internaute</i></p>
+            <p>- <i>chefuichef</i></p>
         </article>
     </main>
+    <footer>
+        <hr>
+        <article>
+            <h1>Si vous voulez continuer l'aventure:</h1>
+            <span>--&gt; </span>
+            <a class="button fluxer" href="https://fluxer.com/" target="_blank">Site de Fluxer</a>
+            <span> &lt;--</span>
+            <p>Je possède un compte sur l'instance officielle de Fluxer et sur mon instance privée</p>
+            <span>Mon nom sur Fluxer pour m'ajouter:</span>
+            <div class="copy-container" onclick="copierTexte()">
+                <input type="text" id="monTexte" value="chefuichef" readonly user-select="none">
+                <button>Copier</button>
+            </div>
+            <p>Hâte de vous revoir dans un meilleur monde! 💙</p>
+        </article>
+    </footer>
 </body>
 </html>
