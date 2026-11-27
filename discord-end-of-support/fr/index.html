@@ -23,10 +23,10 @@
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            font-family: Bahnschrift;
+            font-family: Bahnschrift, sans-serif;
         }
 
-        header, main {
+        header, main, footer article {
             padding: 0 16px;
         }
         header {
@@ -95,7 +95,7 @@
             max-width: 400px;
         }
         .copy-container > * {
-            font-family: Consolas;
+            font-family: Consolas, sans-serif;
         }
 
         .copy-container input {
@@ -117,10 +117,18 @@
             background: RGBA(128,128,128,0.15);
             color: white;
             cursor: pointer;
+            transition-duration: 0.1s;
+
         }
 
         .copy-container button:hover {
             background: RGBA(128,128,128,0.35);
+            transform: scale(0.95);
+
+        }
+        .copy-container button:active {
+            background: RGBA(128,255,128,0.75);
+            transform: scale(0.90);
         }
     </style>
     <script>
@@ -132,9 +140,17 @@
             });
         });
         
-        function copierTexte() {
-          const champ = document.getElementById("monTexte");
-          navigator.clipboard.writeText(champ.value);
+        function copy(button) {
+            const input = button.parentElement.querySelector("input");
+
+            navigator.clipboard.writeText(input.value);
+
+            const oldText = button.textContent;
+            button.textContent = "✅";
+
+            setTimeout(() => {
+                button.textContent = oldText;
+            }, 1500);
         }
     </script>
 </head>
@@ -238,10 +254,10 @@
             <a class="button fluxer" href="https://fluxer.com/" target="_blank">Site de Fluxer</a>
             <span> &lt;--</span>
             <p>Je possède un compte sur l'instance officielle de Fluxer et sur mon instance privée</p>
-            <span>Mon nom sur Fluxer pour m'ajouter:</span>
-            <div class="copy-container" onclick="copierTexte()">
-                <input type="text" id="monTexte" value="chefuichef" readonly user-select="none">
-                <button>Copier</button>
+            <label for="monTexte" >Mon nom sur Fluxer pour m'ajouter:</label>
+            <div class="copy-container">
+                <input value="chefuichef" readonly>
+                <button onclick="copy(this)">Copier</button>
             </div>
             <p>Hâte de vous revoir dans un meilleur monde! 💙</p>
         </article>
