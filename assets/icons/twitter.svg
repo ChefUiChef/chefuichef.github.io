@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1024" height="1024" viewBox="0 0 1024 1024" xml:space="preserve">
+<desc>Created with Fabric.js 6.5.3</desc>
+<defs>
+</defs>
+<g transform="matrix(4.1601 0 0 4.1601 512 512)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(29,155,240); fill-rule: nonzero; opacity: 1;"  transform=" translate(-124.075, -101.5037)" d="M 221.95 51.29 C 222.1 53.46 222.1 55.63 222.1 57.82 C 222.1 124.55 171.3 201.51 78.41 201.51 L 78.41 201.47 C 50.97 201.51 24.1 193.65 1 178.83 C 4.99 179.31 9 179.55 13.02 179.56 C 35.76 179.58 57.85 171.95 75.74 157.9 C 54.13 157.49 35.18 143.4 28.56 122.83 C 36.13 124.29 43.93 123.99 51.36 121.96 C 27.8 117.2 10.85 96.5 10.85 72.46 L 10.85 71.82 C 17.87 75.73 25.73 77.9 33.77 78.14 C 11.58 63.31 4.74 33.79 18.14 10.71 C 43.78 42.26 81.61 61.44 122.22 63.47 C 118.15 45.93 123.71 27.55 136.83 15.22 C 157.17 -3.9 189.16 -2.92 208.28 17.41 C 219.59 15.18 230.43 11.03 240.35 5.15 C 236.58 16.84 228.69 26.77 218.15 33.08 C 228.16 31.9 237.94 29.22 247.15 25.13 C 240.37 35.29 231.83 44.14 221.95 51.29 Z" stroke-linecap="round" />
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1024" height="1024" viewBox="0 0 1024 1024" xml:space="preserve">
+<desc>Created with Fabric.js 6.5.3</desc>
+<defs>
+</defs>
+<g transform="matrix(0.3656 0 0 0.3656 512 512)"  >
+<g style=""   >
+		<g transform="matrix(1 0 0 1 200 -275)" id="Layer_1"  >
+<polygon style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;"  points="800,175 400,575 0,575 -350,925 -350,575 -800,575 -800,-925 800,-925 " />
+</g>
+		<g transform="matrix(1 0 0 1 0 0)" id="Layer_1-2"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(145,70,255); fill-rule: nonzero; opacity: 1;"  transform=" translate(-1200, -1400)" d="M 500 0 L 0 500 L 0 2300 L 600 2300 L 600 2800 L 1100 2300 L 1500 2300 L 2400 1400 L 2400 0 L 500 0 Z M 2200 1300 L 1800 1700 L 1400 1700 L 1050 2050 L 1050 1700 L 600 1700 L 600 200 L 2200 200 L 2200 1300 Z" stroke-linecap="round" />
+</g>
+		<g transform="matrix(1 0 0 1 600 -550)" id="Layer_1-2"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(145,70,255); fill-rule: nonzero; opacity: 1;"  x="-100" y="-300" rx="0" ry="0" width="200" height="600" />
+</g>
+		<g transform="matrix(1 0 0 1 50 -550)" id="Layer_1-2"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(145,70,255); fill-rule: nonzero; opacity: 1;"  x="-100" y="-300" rx="0" ry="0" width="200" height="600" />
+</g>
+</g>
+</g>
+</svg>

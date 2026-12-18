@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1024" height="1024" viewBox="0 0 1024 1024" xml:space="preserve">
+<desc>Created with Fabric.js 6.5.3</desc>
+<defs>
+</defs>
+<g transform="matrix(3.9845 0 0 3.9845 512 512)"  >
+<g style=""   >
+		<g transform="matrix(1 0 0 1 0 0)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,0,0); fill-rule: nonzero; opacity: 1;"  transform=" translate(-127.9977, -89.6425)" d="M 250.346 28.075 C 247.358 17.0326 238.7323 8.4065 227.69 5.418 C 207.824 0 127.87 0 127.87 0 C 127.87 0 47.912 0.164 28.046 5.582 C 17.0034 8.5707 8.3777 17.1972 5.39 28.24 C -0.619 63.538 -2.95 117.324 5.555 151.21 C 8.543 162.2524 17.1687 170.8785 28.211 173.867 C 48.077 179.285 128.033 179.285 128.033 179.285 C 128.033 179.285 207.988 179.285 227.853 173.867 C 238.8957 170.8788 247.5218 162.2527 250.51 151.21 C 256.848 115.862 258.801 62.11 250.346 28.076 Z" stroke-linecap="round" />
+</g>
+		<g transform="matrix(1 0 0 1 7.5873 -0.0005)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;"  transform=" translate(-135.585, -89.642)" d="M 102.421 128.06 L 168.749 89.642 L 102.421 51.224 Z" stroke-linecap="round" />
+</g>
+</g>
+</g>
+</svg>
