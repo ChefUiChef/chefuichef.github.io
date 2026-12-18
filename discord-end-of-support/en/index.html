@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>End of Support</title>
+    <!-- (Start) Discord Embed -->
+    <meta content="See you soon! Let's meet somewhere else 🤗" property="og:title" />
+    <meta content="As of January 1st, 2027, I will be no more. And it will be time to turn the page... (more info)" property="og:description" />
+    <meta content="https://chefuichef.fr/discord-end-of-support" property="og:url" />
+    <meta content="article" property="og:type" />
+    <meta content="#646BB1" data-react-helmet="true" name="theme-color">
+    <!-- (End) Discord Embed -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: #080808;
+            color: #B0B0B0;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: Bahnschrift, sans-serif;
+        }
+
+        header, main, footer article {
+            padding: 0 16px;
+        }
+        header {
+            text-align: center;
+        }
+
+        main {
+            max-width:1080px;
+            margin:auto;
+        }
+
+        h1,h2 {
+            color: #D0D0D0;
+            padding: 0;
+        }
+
+        article p {
+            padding:0 0 0 22px;
+        }
+
+        strong {
+            color:#FFF;
+        }
+        
+        footer article {
+            margin: auto;
+            max-width: 1080px;
+        }
+        
+        .button {
+            text-decoration: none;
+            padding: 6px;
+            border-radius: 8px;
+        }
+        .fluxer {
+            background-color: #4641D9;
+            color: #FFFFFF;
+            transition-duration: 0.3s;
+        }
+        .fluxer:hover {
+            background-color: #6C6BD6;
+        }
+
+        @media (max-width: 768px) {
+            h1,h2 {
+                font-size:24px;
+            }
+            article p {
+                padding: 0 0 0 12px;
+            }
+        }
+        
+        h1[id], h2[id], h3[id], h4[id], h5[id], h6[id] {
+            scroll-margin-top: 16px;
+            cursor: pointer;
+        }
+
+
+        .copy-container {
+            background-color: RGBA(128,128,128,0.05);
+            padding: 2px;
+            border: 2px dashed #808080;
+            border-radius: 8px;
+            display: flex;
+            gap: 8px;
+            max-width: 400px;
+        }
+        .copy-container > * {
+            font-family: Consolas, sans-serif;
+        }
+
+        .copy-container input {
+            flex: 1;
+            padding: 10px 12px;
+            border: 0;
+            border-radius: 8px;
+            color: #FFFFFF;
+            font-size: 14px;
+            background: RGBA(0,0,0,0.05);
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .copy-container button {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 8px;
+            background: RGBA(128,128,128,0.15);
+            color: white;
+            cursor: pointer;
+            transition-duration: 0.1s;
+
+        }
+
+        .copy-container button:hover {
+            background: RGBA(128,128,128,0.35);
+            transform: scale(0.95);
+
+        }
+        .copy-container button:active {
+            background: RGBA(128,255,128,0.75);
+            transform: scale(0.90);
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('h1[id], h2[id], h3[id], h4[id], h5[id], h6[id]').forEach(titre => {
+                titre.addEventListener('click', () => {
+                    window.location.hash = titre.id;
+                });
+            });
+        });
+        
+        function copy(button) {
+            const input = button.parentElement.querySelector("input");
+
+            navigator.clipboard.writeText(input.value);
+
+            const oldText = button.textContent;
+            button.textContent = "✅";
+
+            setTimeout(() => {
+                button.textContent = oldText;
+            }, 1500);
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>01/01/2027 - End of Discord</h1>
+        <hr>
+    </header>
+    <main>
+        <article>
+            <h1>Turning the Page: I'm Leaving Discord on January 1, 2027</h1>
+
+            <p>Hey everyone,</p>
+            <p>Today, on <strong>January 1, 2027</strong>, I have a bit of an unusual announcement to make. After spending several years on Discord, I've made the decision to turn the page and gradually leave a platform that has nevertheless played a significant role in my daily life.</p>
+            <p>This isn't a decision I've made on a whim. It's the result of several events, numerous controversies, and, above all, a gradual loss of trust.</p>
+            <p>So, I thought it was time to explain why.</p>
+
+            <h2 id="why">- Why Have I Reached This Point?</h2>
+
+            <p>For a long time, Discord was a platform I genuinely enjoyed. It made it easy to bring communities together, chat with friends, share our passions, and spend quality time together. It was simple, convenient, and generally pleasant to use.</p>
+            <p>But over time, certain decisions started making me seriously reconsider my relationship with the platform.</p>
+            <p>I'm thinking in particular of the discontinuation of <strong>Nitro Classic</strong>, a subscription tier I particularly liked, as well as the various controversies surrounding Discord's direction and its data management policies.</p>
+            <p>What concerns me most today is the issue of <strong>age verification</strong>. The possibility of having to submit an identity document, with the verification process potentially involving third-party providers, raises some very real concerns for me regarding privacy, security, and the level of trust we can place in a platform.</p>
+            <p>And that's not all. Security incidents and data breaches associated with Discord have also heightened my concerns. When sensitive information can be exposed, it's hard not to wonder whether our data is truly being adequately protected.</p>
+            <p>At some point, I found myself asking a very simple question: <strong>Do I still want to entrust my data to a service I no longer really identify with?</strong></p>
+            <p>In the end, my answer was no.</p>
+            <p>That's also why I've decided to cancel my Nitro Boost subscription after two years of loyalty. It may be just another subscription among many, but to me, it's also a way of no longer financially supporting a service I've lost faith in.</p>
+
+            <h2 id="privacy">🔒 Privacy: A Cause Close to My Heart</h2>
+
+            <p>Beyond Discord, there's another issue that's been concerning me: the European-level <i>Chat Control</i> proposal.</p>
+            <p>The idea of measures that could lead to private communications being analyzed in an effort to combat illegal content strikes me as particularly concerning, especially when considering the risks to the confidentiality of our conversations and the encryption of our communications.</p>
+            <p>I fully understand the need to protect people and fight online abuse. But I also believe we need to know where to draw the line. Security should not become an excuse for systematically undermining everyone's privacy.</p>
+            <p>In my view, <strong>protecting users should not mean indiscriminately monitoring their conversations</strong>.</p>
+            <p>That's another reason why, as a matter of principle, I want to distance myself from platforms and services whose future direction could ultimately conflict with this vision.</p>
+
+            <h2 id="wheredowego">- So, Where Do We Go From Here?</h2>
+
+            <p>Leaving Discord is all well and good, but we still need to find an alternative!</p>
+            <p>So, lately, I've taken some time to look into what's available elsewhere. And honestly, there are quite a few interesting projects worth exploring.</p>
+            <p>Among the ones I've discovered or been following, I'd particularly like to mention:</p>
+            <ul>
+                <li><strong>GameVox</strong>, an alternative focused on conversations and gaming communities.</li>
+                <li><strong>Matrix Element</strong>, an interesting solution for those looking for greater decentralization and more control over their communications.</li>
+                <li><strong>Stoat</strong>, which aims to offer an experience similar to Discord.</li>
+                <li><strong>Yapin'</strong>, whose development I've particularly enjoyed following over time.</li>
+            </ul>
+            <p>Each of these platforms has its own strengths, weaknesses, and philosophy. None of them is perfect, and I think it's important to keep that in mind rather than expecting to immediately find an exact Discord clone.</p>
+            <p>But among all these possibilities, one solution particularly caught my attention.</p>
+
+            <h2 id="mychoice">- My Choice: Fluxer</h2>
+
+            <p>After giving it some thought, I've settled on <strong>Fluxer</strong>, an open-source platform that better aligns with what I'm looking for today.</p>
+            <p>What interests me isn't simply finding an interface that looks like Discord. Above all, it's about regaining some control over my experience and the space where I want to bring my community together.</p>
+            <p>Of course, Fluxer has its shortcomings, and some compromises will be inevitable. I'm not going to pretend that everything will be perfect from day one. We'll probably have to adjust to certain differences, accept that some features may not be as advanced or convenient as they are on Discord, and give the project time to continue evolving.</p>
+            <p>But from my perspective, these compromises are perfectly acceptable considering what the platform already has to offer.</p>
+            <p>It provides all the essentials needed to keep a small community alive:</p>
+            <ul>
+                <li>Servers to bring members together.</li>
+                <li>Bots to add features and automate certain tasks.</li>
+                <li>Private messages for one-on-one conversations.</li>
+                <li>Text and voice channels to communicate with one another.</li>
+                <li>The ability to use your webcam and share your screen.</li>
+            </ul>
+            <p>In short, everything we need to keep chatting, gaming, and sharing great moments with one another!</p>
+            <p>But there's one particular aspect that really tips the scales for me: <strong>the ability to host my own server and remain in control of it</strong>.</p>
+            <p>That's the aspect I'm especially excited about. Being able to manage my own space, better understand how it works, and become less dependent on a centralized platform is a real advantage in my eyes.</p>
+            <p>Obviously, this also comes with responsibilities: maintenance, configuration, security, and server management won't take care of themselves. But that's precisely the freedom and independence that appeal to me.</p>
+            <p>I'd rather have the opportunity to build something my own way, even if it requires a little extra effort, than be entirely dependent on the decisions of a company.</p>
+
+            <h2 id="migration">A Platform Change, Not a Goodbye to People</h2>
+
+            <p>There's one thing I'd still like to make clear: if I'm leaving Discord, it's not because I want to lose touch with the people I've met there.</p>
+            <p>Quite the opposite!</p>
+            <p>Discord has allowed me to meet some wonderful people, discover communities, and share countless moments with people I might never have met otherwise. And for that, I certainly won't dismiss everything this platform has brought into my life.</p>
+            <p>What I'm questioning above all are the platform's decisions and whether I can still trust it, not the people who use it.</p>
+            <p>So, I hope that those of you who would like to continue this journey with me will be able to find me on Fluxer. Of course, everyone is free to choose whichever platform suits them best, and I completely respect that.</p>
+            <p>I'm not asking you to leave Discord yourselves, nor am I asking you to follow me blindly. I simply want to make a choice that better reflects my values and expectations.</p>
+
+            <h2 id="conclusion">To Wrap Things Up...</h2>
+
+            <p>So, January 1, 2027, marks the beginning of a new chapter for me.</p>
+            <p>After several years on Discord, two years of Nitro Boost, and countless memories, I've decided to take a different path. My loss of trust, concerns about personal data, and the changes on the horizon have all led me to make this decision.</p>
+            <p>I know Fluxer won't be perfect. I also know that not everyone will want to change their habits. And that's completely understandable.</p>
+            <p>But I want to try something different, support an open-source approach, and find an environment where I feel more aligned with my principles.</p>
+            <p>So, thank you to everyone who has shared a part of this journey with me on Discord. Thank you for the conversations, the laughs, the crazy moments, the projects, and all those little things that made this experience memorable.</p>
+            <p><strong>Platforms change, habits evolve, but the connections we make and the memories we create remain.</strong></p>
+            <p>As for me, I'll see you on Fluxer as we continue this journey!</p>
+            <p>Take care of yourselves, protect your privacy, and above all, keep building and nurturing your communities in whatever way you see fit.</p>
+
+            <p><strong>See you soon, everyone, and long live free communities!</strong> 💙</p>
+
+
+            <p>- <i>chefuichef</i></p>
+        </article>
+    </main>
+    <footer>
+        <hr>
+        <article>
+            <h1>If you want to continue the adventure:</h1>
+            <span>--&gt; </span>
+            <a class="button fluxer" href="https://fluxer.com/" target="_blank">Fluxer Website</a>
+            <span> &lt;--</span>
+            <p>I have an account on the official Fluxer instance and on my own private instance</p>
+            <label for="monTexte" >My name on Fluxer to add me:</label>
+            <div class="copy-container">
+                <input value="chefuichef" readonly>
+                <button onclick="copy(this)">Copy</button>
+            </div>
+            <p>And my Tag: #9008</p>
+            <p>Looking forward to seeing you again in a better world! 💙</p>
+        </article>
+    </footer>
+</body>
+</html>
